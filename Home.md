@@ -1,5 +1,7 @@
 Welcome to the adv_fin_ml wiki!
 
+<!-- Generated below by scripts/publish_github_wiki.py. Edit above this line only. -->
+
 Learn López de Prado's *Advances in Financial Machine Learning* by building it, on real tick data. This wiki holds the reading; the [repository](https://github.com/neeland/adv_fin_ml) holds the notebooks you run.
 
 ## Start here

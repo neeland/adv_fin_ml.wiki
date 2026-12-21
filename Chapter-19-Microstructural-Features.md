@@ -27,7 +27,7 @@ Sections: §19.1–19.7 · Snippets 19.1–19.2 · Notebooks: `19x_order_flow_me
 
 AFML §19.6.5 (Toth et al. 2011) notes sub-hour order-flow memory comes from **order splitting**, not herding. Testing Muhle-Karbe et al. (2026) ($`H_0 \approx 3/4`$) on exact Binance aggressor sides:
 
-![19x · Order-flow H0 and unified scaling predictions (31 symbol-months, 95% CI); 0; Signed dollars H0; 0.633; Signed trade count H0; 0.827; Volume H (measured); 0.114; Vol H (measured); 0.0931; Vol H (2·H0 − 1.5 pred); -0.235](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/19x-order-flow-h0-and-unified-scaling-predictions-31-symbol.png)
+![19x · Order-flow H0 and unified scaling predictions (31 symbol-months, 95% CI); 0; Signed dollars H0; 0.633; Signed trade count H0; 0.827; Volume H (measured); 0.114; Vol H (measured); 0.0931; Vol H (2·H0 − 1.5 pred); -0.235](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/19x-order-flow-h0-and-unified-scaling-predictions-31-symbol-06b55dcc.png)
 
 **Panel verdict (`19x`):** `ch19-flow-persistence` ❌ not supported — dollar flow is persistent (**30/31**), yet whale bursts pull `H0 = 0.633 [0.602, 0.670]` (vs. `H0_count = 0.827`), flipping $`2H_0 - 1.5`$ negative (`-0.235` vs. `0.093`); volume scaling $`H_0 - 0.5`$ matches!
 

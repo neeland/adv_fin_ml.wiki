@@ -57,4 +57,4 @@ workflow that runs ruff and the unit tests (before, CI only published the wiki).
 
 ---
 
-Source: [`docs/audit-2026-12.md`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/docs/audit-2026-12.md)
+Source: [`docs/audit-2026-12.md`](https://github.com/neeland/adv_fin_ml/blob/main/docs/audit-2026-12.md)

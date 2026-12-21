@@ -29,7 +29,7 @@ Sections: §5.1–5.7 · Snippets 5.1–5.4 · Table 5.1 · Notebooks: `05_fract
 * **AFML Table 5.1 benchmark (§5.6):** across 87 global futures, $`d=1`$ over-differentiates *every contract*; E-mini S&P 500 passes 5% ADF (`-2.8623`) at **$`d^* \approx 0.35`$** with **0.995 correlation** to log-prices (vs. `0.03` for $`d=1`$).
 * **Measurement-error caveat (`05x`, Cont & Das 2024):** additive noise in $`\log RV_t`$ makes smooth OU volatility ($`H=0.5`$) look rough ($`d_{\text{mem}} = H - \tfrac{1}{2} \approx -0.4`$):
 
-![05x · Hurst exponent H: smooth OU twin vs real 5-min realised variance (31 months); 0; Twin: true spot (OU); 0.486; Twin: realised (30 rets); 0.113; Real crypto data (RV); 0.0931](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/05x-hurst-exponent-h-smooth-ou-twin-vs-real-5-min-realised-v.png)
+![05x · Hurst exponent H: smooth OU twin vs real 5-min realised variance (31 months); 0; Twin: true spot (OU); 0.486; Twin: realised (30 rets); 0.113; Real crypto data (RV); 0.0931](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/05x-hurst-exponent-h-smooth-ou-twin-vs-real-5-min-realised-v-1336956e.png)
 
 **Panel verdict (`05x`):** `ch05-roughness-is-an-artefact` ⚖️ mixed (`H_realised = 0.113 [0.105, 0.121]`, `data − twin = -0.020 [-0.031, -0.007]`).
 

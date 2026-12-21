@@ -28,7 +28,7 @@ c_t = \sum_{i=1}^I \mathbf{1}_{t,i}, \qquad \bar u_i = \frac{1}{T_i}\sum_{t=t_{i
 
 * **Safe `t1` usage (§4.4):** using `t1` in training weights is *not* look-ahead leakage (never used as features or at test time). **Neutral-label trap (§4.6):** return attribution breaks on `0` labels; drop them. Watch `sklearn` issue `#4324` on class weights (§4.8).
 
-![04x · 5% test false-alarm rate on shuffled noise at look-back L = 48; 0; Overlapping (step=1); 73.9%; Disjoint (step=48); 4.48%; Uniqueness (t / √48); 1.81%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/04x-5-test-false-alarm-rate-on-shuffled-noise-at-look-back-l.png)
+![04x · 5% test false-alarm rate on shuffled noise at look-back L = 48; 0; Overlapping (step=1); 73.9%; Disjoint (step=48); 4.48%; Uniqueness (t / √48); 1.81%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/04x-5-test-false-alarm-rate-on-shuffled-noise-at-look-back-l-8ce3100b.png)
 
 **Panel verdict (`04x`):** `ch04-overlap-inflates-momentum` ✅ supported — at $`L=48`$, real mean $`|t|`$ collapses from `3.65 [2.72, 4.52]` to `0.77 [0.57, 0.95]` (`|t| > 1.96` drops `61% → 6%`).
 

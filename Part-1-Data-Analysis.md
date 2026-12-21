@@ -40,7 +40,7 @@ S^+_t = \max(0, S^+_{t-1} + r_t), \quad S^-_t = \min(0, S^-_{t-1} + r_t)
 * **Triple barrier** (Snippets 3.1–3.5): first touch of profit-take ($`\pi\sigma`$), stop-loss ($`-\varsigma\sigma`$), or vertical expiry ($`t_1`$) — eliminates fixed-horizon regime drift.
 * **Meta-labelling** (Snippets 3.6–3.7): secondary classifier learns *whether* to bet and *size* given primary side.
 
-![03x · Net return per bet after 10 bps taker fees (31 symbol-months, 95% CI); 0; time + next bar; -9.49 bps; time + triple barrier; -6.59 bps; dollar + triple barrier; -8.52 bps; CUSUM + triple barrier; -9.08 bps](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/03x-net-return-per-bet-after-10-bps-taker-fees-31-symbol-mon.png)
+![03x · Net return per bet after 10 bps taker fees (31 symbol-months, 95% CI); 0; time + next bar; -9.49 bps; time + triple barrier; -6.59 bps; dollar + triple barrier; -8.52 bps; CUSUM + triple barrier; -9.08 bps](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/03x-net-return-per-bet-after-10-bps-taker-fees-31-symbol-mon-671706b7.png)
 
 **Panel verdicts (`03x`):** `ch03-cusum-triple-barrier-wins` ❌ not supported · `ch03-no-basis-for-deployment` ✅ supported. Better bars and labels structure the task cleanly, yet basic bar features never clear 10 bps taker fees (`cusum_tb − time_next = +0.41 bps [-3.23, +3.09]`).
 
@@ -51,7 +51,7 @@ S^+_t = \max(0, S^+_{t-1} + r_t), \quad S^-_t = \min(0, S^-_{t-1} + r_t)
 * **Concurrency** $`c_t = \sum_i \mathbf{1}_{t,i}`$ and **average uniqueness** $`\bar u_i = \frac{1}{T_i}\sum_t 1/c_t`$ measure true independent sample size ($`\sum \bar u_i \ll N`$).
 * **Sequential bootstrap** (Snippets 4.3–4.5) down-weights redundant draws; **return attribution** (4.10) & **cumulative-uniqueness time decay** (4.11) weight economic impact.
 
-![04x · 5% test false-alarm rate on shuffled noise at look-back L = 48; 0; Overlapping (step=1); 73.9%; Disjoint (step=48); 4.48%; Uniqueness (t / √48); 1.81%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/04x-5-test-false-alarm-rate-on-shuffled-noise-at-look-back-l.png)
+![04x · 5% test false-alarm rate on shuffled noise at look-back L = 48; 0; Overlapping (step=1); 73.9%; Disjoint (step=48); 4.48%; Uniqueness (t / √48); 1.81%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/04x-5-test-false-alarm-rate-on-shuffled-noise-at-look-back-l-8ce3100b.png)
 
 **Panel verdict (`04x`):** `ch04-overlap-inflates-momentum` ✅ supported — at $`L=48`$, real mean $`|t|`$ drops from `3.65 [2.72, 4.52]` to `0.77 [0.57, 0.95]` (`|t| > 1.96` plunges from `61%` to `6%`).
 
@@ -62,7 +62,7 @@ S^+_t = \max(0, S^+_{t-1} + r_t), \quad S^-_t = \min(0, S^-_{t-1} + r_t)
 * **FFD** (Snippets 5.1–5.4): $`(1-B)^d = \sum w_k B^k`$ with $`w_k = -w_{k-1}\frac{d-k+1}{k}`$, truncated at $`|w_k| < \tau`$. Pick smallest $`d^* < 1`$ passing 5% ADF while keeping high correlation with $`\log p_t`$.
 * **Frontier `05x` (Cont & Das 2024):** does $`\log RV_t = \log\sigma_t^2 + \varepsilon_t`$ make *smooth* volatility ($`H = 0.5`$) look rough?
 
-![05x · Hurst exponent H: smooth OU twin vs real 5-min realised variance (31 months); 0; Twin: true spot (OU); 0.486; Twin: realised (30 rets); 0.113; Real crypto data (RV); 0.0931](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/05x-hurst-exponent-h-smooth-ou-twin-vs-real-5-min-realised-v.png)
+![05x · Hurst exponent H: smooth OU twin vs real 5-min realised variance (31 months); 0; Twin: true spot (OU); 0.486; Twin: realised (30 rets); 0.113; Real crypto data (RV); 0.0931](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/05x-hurst-exponent-h-smooth-ou-twin-vs-real-5-min-realised-v-1336956e.png)
 
 **Panel verdict (`05x`):** `ch05-roughness-is-an-artefact` ⚖️ mixed — estimation error creates nearly all apparent roughness (`H_realised = 0.113 [0.105, 0.121]`, 31/31 `< 0.4`), while real data is slightly rougher still (`data − twin = -0.020 [-0.031, -0.007]`).
 

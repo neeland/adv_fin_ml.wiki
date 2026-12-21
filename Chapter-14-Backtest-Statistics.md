@@ -27,7 +27,7 @@ v(\rho) = \frac{1+\rho}{1-\rho} - \frac{1+\rho+\rho^2}{1-\rho^2}\,\gamma_3\,\wid
 
 * **Scale/kurtosis & $`F_1`$ traps (§14.7–14.8, Table 14.1):** evaluate PSR at **non-annualised** frequency with **raw** $`\gamma_4`$; flip binary labels so negatives are the majority before using $`F_1`$ (else all-1s inflates $`F_1`$).
 
-![14x · 5% false-alarm rate on zero-skill AR(1) crypto returns (31 symbol-months); 0; Naive Normal (ρ=0.5); 18.3%; AFML-2018 iid PSR (ρ=0.5); 18.2%; 2026 AR(1) PSR (ρ=0.5); 5.18%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/14x-5-false-alarm-rate-on-zero-skill-ar-1-crypto-returns-31.png)
+![14x · 5% false-alarm rate on zero-skill AR(1) crypto returns (31 symbol-months); 0; Naive Normal (ρ=0.5); 18.3%; AFML-2018 iid PSR (ρ=0.5); 18.2%; 2026 AR(1) PSR (ρ=0.5); 5.18%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/14x-5-false-alarm-rate-on-zero-skill-ar-1-crypto-returns-31-2aa539f5.png)
 
 **Panel verdict (`14x`):** `ch14-sharpe-inference-pitfalls` ⚖️ mixed — AR(1) PSR fixes $`\rho=0.5`$ false alarms (`18.3% → 5.2%`); on liquid crypto ($`\hat\rho \approx 0.016`$), **$`N_{\text{eff}} = 3.63`$ of 48** and **oFDR `43.5%`** (`>50%` in `16`/31 months) dominate.
 

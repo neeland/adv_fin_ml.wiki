@@ -61,4 +61,4 @@ After two independent correct checks on a subskill, offer to raise its level in 
 
 ---
 
-Source: [`.claude/skills/check-my-work/SKILL.md`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/.claude/skills/check-my-work/SKILL.md)
+Source: [`.claude/skills/check-my-work/SKILL.md`](https://github.com/neeland/adv_fin_ml/blob/main/.claude/skills/check-my-work/SKILL.md)

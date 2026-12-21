@@ -61,4 +61,4 @@ with the same command, arguments and environment. Hand work over through `HANDOF
 
 ---
 
-Source: [`docs/tutor-setup.md`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/docs/tutor-setup.md)
+Source: [`docs/tutor-setup.md`](https://github.com/neeland/adv_fin_ml/blob/main/docs/tutor-setup.md)

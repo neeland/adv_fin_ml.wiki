@@ -29,7 +29,7 @@ t_1 = \min\!\big(t_{\text{pt}},\; t_{\text{sl}},\; t_1^{\max}\big), \qquad r_i =
 * **Rare classes (§3.9, Snippet 3.8):** `dropLabels` removes classes below `minPct` while keeping $`\ge 2`$ classes; watch `sklearn` issue `#8566`.
 * **Honest 31-month panel (`03x`, 10 bps taker fees):**
 
-![03x · Net return per bet after 10 bps taker fees (31 symbol-months, 95% CI); 0; time + next bar; -9.49 bps; time + triple barrier; -6.59 bps; dollar + triple barrier; -8.52 bps; CUSUM + triple barrier; -9.08 bps](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/03x-net-return-per-bet-after-10-bps-taker-fees-31-symbol-mon.png)
+![03x · Net return per bet after 10 bps taker fees (31 symbol-months, 95% CI); 0; time + next bar; -9.49 bps; time + triple barrier; -6.59 bps; dollar + triple barrier; -8.52 bps; CUSUM + triple barrier; -9.08 bps](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/03x-net-return-per-bet-after-10-bps-taker-fees-31-symbol-mon-671706b7.png)
 
 **Verdicts:** `ch03-cusum-triple-barrier-wins` ❌ not supported · `ch03-no-basis-for-deployment` ✅ supported (`cusum_tb − time_next = +0.41 [-3.23, +3.09]` bps). Better bars/labels structure the task cleanly, but basic bar features do not manufacture alpha.
 

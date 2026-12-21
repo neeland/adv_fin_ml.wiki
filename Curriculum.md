@@ -3,7 +3,7 @@ One notebook per idea, in book order. Every notebook is **theory in a few equati
 *Advances in Financial Machine Learning* (Wiley, 2018). Notes followed: Robert Martin's [summary](https://reasonabledeviations.com/notes/adv_fin_ml/) and Marcos López de
 Prado's primary lectures, code, videos, and post-2018 papers mapped in [`quantresearch.md`](https://github.com/neeland/adv_fin_ml/blob/main/docs/quantresearch.md).
 
-Status: ✅ built and tested · 🟡 planned (ask an agent to build it with [`AGENTS.md`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/AGENTS.md))
+Status: ✅ built and tested · 🟡 planned (ask an agent to build it with [`AGENTS.md`](https://github.com/neeland/adv_fin_ml/blob/main/AGENTS.md))
 
 ## Part 1 · Data analysis
 

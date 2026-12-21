@@ -33,7 +33,7 @@ Frontier notebooks: `11x_leaky_oracle` · `14x_sharpe_inference` · Official scr
 
 DSR and PBO guard against **searching too many random trials** — never against **bugs in the code** (`delay=0`, one missing `.shift(1)`).
 
-![11x · DSR & PBO across 31 symbol-months (leaky delay=0 passes 31/31!); 0; Honest winner (DSR); 0.0196; Gross winner (DSR); 0.406; Leaky oracle (DSR); 1; Leaky oracle (PBO); 0](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/11x-dsr-pbo-across-31-symbol-months-leaky-delay-0-passes-31.png)
+![11x · DSR & PBO across 31 symbol-months (leaky delay=0 passes 31/31!); 0; Honest winner (DSR); 0.0196; Gross winner (DSR); 0.406; Leaky oracle (DSR); 1; Leaky oracle (PBO); 0](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/11x-dsr-pbo-across-31-symbol-months-leaky-delay-0-passes-31-4ff98af5.png)
 
 **Panel verdict (`11x`):** `ch11-leaky-oracle-passes` ✅ supported — the leaky oracle wins **31/31 (100%)** months with `DSR > 0.95` (min `0.9999`) and `PBO = 0.000`, yet delaying by 1 bar flips Sharpe from `1.05 [0.98, 1.10]` to `-0.12 [-0.14, -0.10]`. **Always run delay & future-perturbation code audits.**
 
@@ -47,7 +47,7 @@ Jointly non-Normal + AR(1) variance factor (`src/afml/stats.py`):
 v(\rho) = \frac{1+\rho}{1-\rho} - \frac{1+\rho+\rho^2}{1-\rho^2}\,\gamma_3\,\widehat{SR} + \frac{1+\rho^2}{1-\rho^2}\,\frac{\gamma_4 - 1}{4}\,\widehat{SR}^2
 ```
 
-![14x · 5% false-alarm rate on zero-skill AR(1) crypto returns (31 symbol-months); 0; Naive Normal (ρ=0.5); 18.3%; AFML-2018 iid PSR (ρ=0.5); 18.2%; 2026 AR(1) PSR (ρ=0.5); 5.18%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/14x-5-false-alarm-rate-on-zero-skill-ar-1-crypto-returns-31.png)
+![14x · 5% false-alarm rate on zero-skill AR(1) crypto returns (31 symbol-months); 0; Naive Normal (ρ=0.5); 18.3%; AFML-2018 iid PSR (ρ=0.5); 18.2%; 2026 AR(1) PSR (ρ=0.5); 5.18%](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/14x-5-false-alarm-rate-on-zero-skill-ar-1-crypto-returns-31-2aa539f5.png)
 
 **Panel verdict (`14x`):** `ch14-sharpe-inference-pitfalls` ⚖️ mixed — AR(1) PSR fixes $`\rho=0.5`$ false alarms (`18.3% → 5.2%`), while on liquid crypto rules $`\hat\rho \approx 0.016`$ keeps single-test shift tiny (`0.0033`); **multiple testing ($`N_{\text{eff}} = 3.63`$ of 48) and Bayesian oFDR (`43.5%`, >50% in `16`/31 months!)** dominate.
 

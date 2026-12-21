@@ -28,7 +28,7 @@ Sections: §18.1–18.8 · Snippets 18.1–18.4 · Notebooks: `18x_entropy_of_th
 
 * **Three Kontoyiannis traps (§18.4):** (1) short strings are non-monotonic; (2) expanding mode needs **even** length $`N`$; (3) trailing bits can become invisible → reverse string `konto(msg[::-1])`. **Adverse selection (§18.8.4):** high VPIN $`|OI_\tau|`$ hurts market makers only when order flow is *high-entropy* (unpredictable).
 
-![18x · Shuffle-corrected predictability (bits/symbol) by transaction-time aggregation; 0; k = 1 trade; 0.0789; k = 4 trades; 0.0136; k = 16 trades; 0.0011; k = 64 trades; 0.000173; k = 256 trades; 0.00017](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/18x-shuffle-corrected-predictability-bits-symbol-by-transact.png)
+![18x · Shuffle-corrected predictability (bits/symbol) by transaction-time aggregation; 0; k = 1 trade; 0.0789; k = 4 trades; 0.0136; k = 16 trades; 0.0011; k = 64 trades; 0.000173; k = 256 trades; 0.00017](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/18x-shuffle-corrected-predictability-bits-symbol-by-transact-86b50eed.png)
 
 **Panel verdict (`18x`):** `ch18-randomness-grows-with-aggregation` ✅ supported (`pred_1 − pred_256 = +0.0787 [+0.0519, +0.1119]` bits/symbol, **31/31 > 0**; 17/31 bid–ask bounce vs. 14/31 sweeps).
 

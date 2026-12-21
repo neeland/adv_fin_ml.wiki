@@ -14,8 +14,8 @@ Stuck? Ask Claude to `/check-my-work` on a hunt: it gives the next hint, not the
 
 | Hunt | Chapter | Symptom | Read first |
 |---|---|---|---|
-| [`pbo_bug.py`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/exercises/bug_hunts/pbo_bug.py) | 11 · Backtest overfitting | On pure noise, PBO should be about 0.5. With 2 strategies it says 1.0. | AFML §11.6, Bailey et al. (2017) §2 |
-| [`embargo_bug.py`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/exercises/bug_hunts/embargo_bug.py) | 7 · Purged CV | With 50-bar labels, a 1% embargo removes nothing at all. | AFML §7.4.2, Snippet 7.2 and 7.3 |
+| [`pbo_bug.py`](https://github.com/neeland/adv_fin_ml/blob/main/exercises/bug_hunts/pbo_bug.py) | 11 · Backtest overfitting | On pure noise, PBO should be about 0.5. With 2 strategies it says 1.0. | AFML §11.6, Bailey et al. (2017) §2 |
+| [`embargo_bug.py`](https://github.com/neeland/adv_fin_ml/blob/main/exercises/bug_hunts/embargo_bug.py) | 7 · Purged CV | With 50-bar labels, a 1% embargo removes nothing at all. | AFML §7.4.2, Snippet 7.2 and 7.3 |
 
 ## How the bugs were found
 
@@ -167,4 +167,4 @@ Finished both? The [audit report](https://github.com/neeland/adv_fin_ml/wiki/Aud
 
 ---
 
-Source: [`exercises/bug_hunts`](https://github.com/neeland/adv_fin_ml/tree/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/exercises/bug_hunts)
+Source: [`exercises/bug_hunts`](https://github.com/neeland/adv_fin_ml/tree/main/exercises/bug_hunts)

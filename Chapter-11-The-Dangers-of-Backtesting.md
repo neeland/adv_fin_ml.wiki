@@ -26,7 +26,7 @@ Sections: §11.1–11.6 · Snippet 11.1 · Figs. 11.1–11.2 · Notebooks: `11x_
 
 Return-matrix tests (DSR, PBO) catch **Sin #4 (data snooping)**, never **Sin #2 (look-ahead bugs)**:
 
-![11x · DSR & PBO across 31 symbol-months (leaky delay=0 passes 31/31!); 0; Honest winner (DSR); 0.0196; Gross winner (DSR); 0.406; Leaky oracle (DSR); 1; Leaky oracle (PBO); 0](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/11x-dsr-pbo-across-31-symbol-months-leaky-delay-0-passes-31.png)
+![11x · DSR & PBO across 31 symbol-months (leaky delay=0 passes 31/31!); 0; Honest winner (DSR); 0.0196; Gross winner (DSR); 0.406; Leaky oracle (DSR); 1; Leaky oracle (PBO); 0](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/11x-dsr-pbo-across-31-symbol-months-leaky-delay-0-passes-31-4ff98af5.png)
 
 **Panel verdict (`11x`):** `ch11-leaky-oracle-passes` ✅ supported — one missing `.shift(1)` (`delay=0`) passes `DSR > 0.95` and `PBO < 0.05` in **31/31 (100%)** months (`min DSR 0.9999`, `max PBO 0.000`), while honest searches pass `0/31`. Shifting 1 bar flips Sharpe `1.05 [0.98, 1.10] → -0.12 [-0.14, -0.10]`.
 

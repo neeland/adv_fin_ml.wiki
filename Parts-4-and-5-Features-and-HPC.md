@@ -29,7 +29,7 @@ Frontier notebooks: `18x_entropy_of_the_tape` · `19x_order_flow_memory` · Dist
 
 * **Plug-in entropy** (Snippet 18.1) is biased downward in small samples; subtract from 20 shuffled copies at equal symbol length (`afml.entropy.predictability`).
 
-![18x · Shuffle-corrected predictability (bits/symbol) by transaction-time aggregation; 0; k = 1 trade; 0.0789; k = 4 trades; 0.0136; k = 16 trades; 0.0011; k = 64 trades; 0.000173; k = 256 trades; 0.00017](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/18x-shuffle-corrected-predictability-bits-symbol-by-transact.png)
+![18x · Shuffle-corrected predictability (bits/symbol) by transaction-time aggregation; 0; k = 1 trade; 0.0789; k = 4 trades; 0.0136; k = 16 trades; 0.0011; k = 64 trades; 0.000173; k = 256 trades; 0.00017](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/18x-shuffle-corrected-predictability-bits-symbol-by-transact-86b50eed.png)
 
 **Panel verdict (`18x`):** `ch18-randomness-grows-with-aggregation` ✅ supported — `pred_1 − pred_256 = +0.0787 [+0.0519, +0.1119]` bits/symbol (**31/31 > 0**, rank corr `-0.89`). Microstructure splits **17/31 bid–ask bounce** (SOL `flip_1 = 0.80`) vs **14/31 sweeps** (BONK `0.39`).
 
@@ -39,7 +39,7 @@ Frontier notebooks: `18x_entropy_of_the_tape` · `19x_order_flow_memory` · Dist
 
 * **Three generations:** (1) Tick rule, Roll, Corwin–Schultz (Snippets 19.1–19.2); (2) Kyle's $`\lambda`$, Amihud's $`\lambda`$, Hasbrouck's $`\lambda`$ (as *t*-values); (3) PIN, **VPIN** (`VPIN.pdf`), order-splitting persistence (§19.6.5), and microstructural info $`\varphi_\tau`$.
 
-![19x · Order-flow H0 and unified scaling predictions (31 symbol-months, 95% CI); 0; Signed dollars H0; 0.633; Signed trade count H0; 0.827; Volume H (measured); 0.114; Vol H (measured); 0.0931; Vol H (2·H0 − 1.5 pred); -0.235](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/19x-order-flow-h0-and-unified-scaling-predictions-31-symbol.png)
+![19x · Order-flow H0 and unified scaling predictions (31 symbol-months, 95% CI); 0; Signed dollars H0; 0.633; Signed trade count H0; 0.827; Volume H (measured); 0.114; Vol H (measured); 0.0931; Vol H (2·H0 − 1.5 pred); -0.235](https://raw.githubusercontent.com/wiki/neeland/adv_fin_ml/images/19x-order-flow-h0-and-unified-scaling-predictions-31-symbol-06b55dcc.png)
 
 **Panel verdict (`19x`):** `ch19-flow-persistence` ❌ not supported — dollar flow IS persistent (**30/31**), yet whale bursts pull `H0` down to `0.633 [0.602, 0.670]` (vs `H0_count = 0.827`), turning $`2H_0 - 1.5`$ negative (`-0.235` vs measured `0.093`). Volume scaling $`H_0 - 0.5`$ matches within CI!
 

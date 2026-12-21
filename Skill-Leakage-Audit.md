@@ -46,4 +46,4 @@ DSR and PBO answer "was the best of many trials lucky?". They do not see look-ah
 
 ---
 
-Source: [`.claude/skills/leakage-audit/SKILL.md`](https://github.com/neeland/adv_fin_ml/blob/29b2db3e6514362b0782b998e0b2e6ce15d4ee1e/.claude/skills/leakage-audit/SKILL.md)
+Source: [`.claude/skills/leakage-audit/SKILL.md`](https://github.com/neeland/adv_fin_ml/blob/main/.claude/skills/leakage-audit/SKILL.md)
